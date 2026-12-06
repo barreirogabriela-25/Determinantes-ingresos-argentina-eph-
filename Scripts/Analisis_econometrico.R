@@ -101,32 +101,27 @@ nrow(base)
 base %>%
   group_by(mujer) %>%
   summarise(
-    ingreso_promedio = weighted.mean(as.numeric(P21), as.numeric(PONDIIO), na.rM = TRUE)
+    ingreso_promedio = weighted.mean(as.numeric(P21), as.numeric(PONDIIO), na.rm = TRUE)
   )
 
 # Ingreso promedio según educación
 base %>%
   group_by(educ) %>%
   summarise(
-    ingreso_promedio = weighted.mean(as.numeric(P21), as.numeric(PONDIIO), na.rM = TRUE))
+    ingreso_promedio = weighted.mean(as.numeric(P21), as.numeric(PONDIIO), na.rm = TRUE))
 
 # Ingreso promedio según registro laboral
 base %>%
   group_by(registrado) %>%
   summarise(
-    ingreso_promedio = weighted.mean(as.numeric(P21), as.numeric(PONDIIO), na.rM = TRUE))
+    ingreso_promedio = weighted.mean(as.numeric(P21), as.numeric(PONDIIO), na.rm = TRUE))
 
 # Ingreso promedio según región
 base %>%
   group_by(region) %>%
   summarise(
-    ingreso_promedio = weighted.mean(as.numeric(P21), as.numeric(PONDIIO), na.rM = TRUE))
+    ingreso_promedio = weighted.mean(as.numeric(P21), as.numeric(PONDIIO), na.rm = TRUE))
 
-# Ingreso promedio según sector económico
-base %>%
-  group_by(rama) %>%
-  summarise(
-    ingreso_promedio = weighted.mean(as.numeric(P21), as.numeric(PONDIIO), na.rM = TRUE))
 
 
 # MODELO ECONOMÉTRICO MCO
